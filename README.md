@@ -1,22 +1,25 @@
-# Rock Paper Scissors (Console)
+# Rock Paper Scissors
 
-A simple Rock Paper Scissors game built with JavaScript as part of The Odin Project Foundations curriculum.
+A simple Rock Paper Scissors game built with Javascript.
 
-The game is played entirely in the browser console and uses `prompt()` to receive the player's choice.
+This project started as a console-based game and was later upgraded into an interactive browser experience with clickable buttons, live score tracking, and a styled user interface.
 
 ## Features
 
-- Play against a computer opponent.
-- Computer randomly selects rock, paper, or scissors.
-- Player enters their choice using a prompt.
-- Game plays 5 rounds.
-- Scores are tracked after each round.
-- Final winner is announced at the end of the game.
+- Play Rock Paper Scissors against a computer opponent.
+- Computer randomly selects Rock, Paper, or Scissors.
+- Player chooses their move using interactive buttons.
+- Tracks rounds and scores dynamically.
+- First player to reach 5 points wins the game.
+- Displays round results after every turn.
+- Disables buttons when the game ends.
+- Responsive and styled user interface.
 
 ## Technologies Used
 
 - HTML5
-- JavaScript (ES6)
+- JavaScript
+- Tailwind CSS
 
 ## How to Run
 
@@ -27,37 +30,35 @@ git clone <repository-url>
 ```
 
 2. Open the project folder.
-
 3. Open `index.html` in your web browser.
+4. Click the Rock, Paper, or Scissors buttons to begin playing.
 
-4. Open the browser's Developer Tools (`F12` or `Ctrl + Shift + I`).
+## How It Works
 
-5. Select the **Console** tab.
+The game uses JavaScript to:
 
-6. Refresh the page and follow the prompts to play.
+- Generate a random computer choice using `Math.random()`.
+- Compare the player's selection against the computer's choice.
+- Determine the winner using conditional statements.
+- Update scores and round information after every game.
+- End the game when either the player or computer reaches 5 points.
 
 ## What I Learned
 
 While building this project, I practiced:
 
-- Functions
-- Variables and scope
-- Conditional statements (`if`, `else if`, `else`)
-- Function parameters and return values
-- Random number generation using `Math.random()`
-- String methods such as `toLowerCase()`
-- Loops (`for`)
-- Keeping track of state using variables
-- Organizing code into reusable functions
-
-## Future Improvements
-
-- Replace `prompt()` with buttons and a graphical user interface.
-- Display scores directly on the webpage.
-- Add images and animations.
-- Validate user input.
-- Allow users to play multiple games without refreshing the page.
-- Improve styling with CSS.
+- Writing and organizing JavaScript functions.
+- Working with variables and scope.
+- Using conditional logic (`if`, `else if`, `else`).
+- Passing values through function parameters.
+- Returning values from functions.
+- Generating random outcomes with `Math.random()`.
+- Managing game state with variables.
+- Manipulating the DOM with JavaScript.
+- Creating and modifying HTML elements dynamically.
+- Adding event listeners to buttons.
+- Updating webpage content based on user interactions.
+- Improving UI design with Tailwind CSS classes.
 
 ## Project Status
 
